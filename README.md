@@ -1,12 +1,8 @@
-# Website Layout
+# WIP Static html portfolio / blog
 
-TODO.md (self explanatory)
+## TODO
 
-docs/_config.yml -> generic configs
+- [ ] Add CV / Motivation
+- [ ] Add Projects
+- [ ] Add Writing
 
-docs/_posts
- -> published posts
-docs/_drafts
- -> drafts
-docs/something_without_prefix_underscode.any
- -> a page on the website
