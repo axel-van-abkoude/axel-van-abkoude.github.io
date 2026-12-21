@@ -1,0 +1,18 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  navbar:
+    tools:
+      - icon: floppy
+        href: /
+      - icon: linkedin
+        href: https://www.linkedin.com/in/axel-van-abkoude/
+      - icon: github
+        href: https://github.com/axel-van-abkoude
+
+format:
+  html:
+    theme: sandstone
+    code-line-numbers: true

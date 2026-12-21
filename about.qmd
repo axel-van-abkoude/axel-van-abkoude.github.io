@@ -1,0 +1,13 @@
+---
+title: "About"
+---
+
+About this site
+
+```{.c}
+int foo() { return 0; }
+```
+
+```{.python}
+import numpy as np
+```
