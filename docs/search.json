@@ -5,12 +5,5 @@
     "title": "About",
     "section": "",
     "text": "About this site\nint foo() { return 0; }\nimport numpy as np"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Home",
-    "section": "",
-    "text": "Home"
   }
 ]
